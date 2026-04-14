@@ -1,0 +1,166 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A beautiful view of farmland and crops.",
+      "imageUrl": "https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?q=80&w=1974&auto=format&fit=crop",
+      "imageHint": "farmland crops"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a smiling farmer.",
+      "imageUrl": "https://picsum.photos/seed/farmer1/100/100",
+      "imageHint": "smiling farmer"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Portrait of another smiling farmer.",
+      "imageUrl": "https://picsum.photos/seed/farmer2/100/100",
+      "imageHint": "happy farmer"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Portrait of a female farmer.",
+      "imageUrl": "https://picsum.photos/seed/farmer3/100/100",
+      "imageHint": "woman farmer"
+    },
+    {
+      "id": "mentor-1",
+      "description": "Profile picture of an agricultural expert.",
+      "imageUrl": "https://picsum.photos/seed/mentor1/100/100",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "product-seeds",
+      "description": "Bag of seeds.",
+      "imageUrl": "https://picsum.photos/seed/seeds/400/300",
+      "imageHint": "seeds bag"
+    },
+    {
+      "id": "product-fertilizer",
+      "description": "Bag of fertilizer.",
+      "imageUrl": "https://picsum.photos/seed/fertilizer/400/300",
+      "imageHint": "fertilizer bag"
+    },
+    {
+      "id": "product-pesticides",
+      "description": "Bottle of pesticide.",
+      "imageUrl": "https://picsum.photos/seed/pesticide/400/300",
+      "imageHint": "pesticide bottle"
+    },
+    {
+      "id": "product-tools",
+      "description": "Gardening tools.",
+      "imageUrl": "https://picsum.photos/seed/tools/400/300",
+      "imageHint": "gardening tools"
+    },
+    {
+      "id": "labourer-1",
+      "description": "Portrait of a male labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer1/100/100",
+      "imageHint": "male farmer portrait"
+    },
+    {
+      "id": "labourer-2",
+      "description": "Portrait of a female labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer2/100/100",
+      "imageHint": "female farmer portrait"
+    },
+    {
+      "id": "labourer-3",
+      "description": "Portrait of a male labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer3/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "labourer-4",
+      "description": "Portrait of a female labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer4/100/100",
+      "imageHint": "smiling woman portrait"
+    },
+    {
+      "id": "labourer-5",
+      "description": "Portrait of a male labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer5/100/100",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "labourer-6",
+      "description": "Portrait of a female labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer6/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "labourer-7",
+      "description": "Portrait of a male labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer7/100/100",
+      "imageHint": "young man portrait"
+    },
+    {
+      "id": "labourer-8",
+      "description": "Portrait of a female labourer.",
+      "imageUrl": "https://picsum.photos/seed/labourer8/100/100",
+      "imageHint": "young woman portrait"
+    },
+    {
+      "id": "shop-1",
+      "description": "Image of an agro supply shop front.",
+      "imageUrl": "https://images.unsplash.com/photo-1580913428023-02c695666d61?q=80&w=400&h=300&fit=crop",
+      "imageHint": "agro shop"
+    },
+    {
+      "id": "shop-2",
+      "description": "Image of a farmers center.",
+      "imageUrl": "https://images.unsplash.com/photo-1601604133485-6e4e5e49594f?q=80&w=400&h=300&fit=crop",
+      "imageHint": "farm store"
+    },
+    {
+      "id": "shop-3",
+      "description": "Image of an agri mart.",
+      "imageUrl": "https://images.unsplash.com/photo-1586520692801-76a7b7c53d0f?q=80&w=400&h=300&fit=crop",
+      "imageHint": "agri mart"
+    },
+    {
+      "id": "shop-4",
+      "description": "Image of a krishi seva kendra.",
+      "imageUrl": "https://images.unsplash.com/photo-1621929379323-86c5f789c6b4?q=80&w=400&h=300&fit=crop",
+      "imageHint": "agriculture store"
+    },
+    {
+      "id": "shop-5",
+      "description": "Image of an agro store.",
+      "imageUrl": "https://images.unsplash.com/photo-1529153541810-7393a5538379?q=80&w=400&h=300&fit=crop",
+      "imageHint": "farm supplies"
+    },
+    {
+      "id": "shop-6",
+      "description": "Image of a modern farm tools store.",
+      "imageUrl": "https://images.unsplash.com/photo-1555819726-0613531c3605?q=80&w=400&h=300&fit=crop",
+      "imageHint": "modern farm tools"
+    },
+    {
+      "id": "customer-1",
+      "description": "Portrait of a customer.",
+      "imageUrl": "https://picsum.photos/seed/customer1/100/100",
+      "imageHint": "customer portrait"
+    },
+    {
+      "id": "customer-2",
+      "description": "Portrait of another customer.",
+      "imageUrl": "https://picsum.photos/seed/customer2/100/100",
+      "imageHint": "client portrait"
+    },
+    {
+      "id": "customer-3",
+      "description": "Portrait of a third customer.",
+      "imageUrl": "https://picsum.photos/seed/customer3/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "customer-4",
+      "description": "Portrait of a premium customer.",
+      "imageUrl": "https://picsum.photos/seed/customer4/100/100",
+      "imageHint": "man portrait"
+    }
+  ]
+}
